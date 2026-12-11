@@ -1,4 +1,4 @@
 
 red,green,blue and yellow 
 red white and orange 
-
+git bug fixed
