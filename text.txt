@@ -1,1 +1,3 @@
-Just created a text.txt file on the main branch
+
+red,green,blue
+
