@@ -1,4 +1,8 @@
 
 red,green,blue and yellow 
 red white and orange 
+<<<<<<< Updated upstream
 git bug fixed
+=======
+I am learing stack
+>>>>>>> Stashed changes
